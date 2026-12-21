@@ -1,9 +1,9 @@
 cask "trek" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.4.81"
-  sha256 arm:   "f7126985a9e350537bff6bc5531feb6f8fa7a5181b76a0c42e08874f62ec6217",
-         intel: "35f4795899eab730c8d5ed689188495c5dc3c8e307b292059f84b7761a56a34d"
+  version "0.4.82"
+  sha256 arm:   "1883fa122b30c8762f1c87a105f06c84087d2d5bdb9105960e3b75da6af3c777",
+         intel: "538d998dbcd06a8eedaac876d1760fda755cb0e21c1d6163aed8dffea9011a8e"
 
   url "https://github.com/dokyit/Trek/releases/download/v#{version}/Trek-#{version}-darwin-#{arch}.dmg",
       verified: "github.com/dokyit/Trek/"
